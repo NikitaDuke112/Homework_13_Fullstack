@@ -1,0 +1,41 @@
+@use '../base/variables';
+
+.square {
+    stroke-width: variables.$stroke-width-default;
+    animation: square-animation 3s infinite alternate;
+}
+
+.rectangle {
+    stroke-width: variables.$stroke-width-default;
+    animation: rectangle-animation 3s infinite alternate;
+}
+
+.circle {
+    stroke-width: variables.$stroke-width-default;
+    animation: circle-animation 3s infinite alternate;
+}
+
+.ellipse {
+    stroke-width: variables.$stroke-width-default;
+    animation: ellipse-animation variables.$anim-duration infinite alternate;
+}
+
+@keyframes square-animation {
+    0% { fill: variables.$color-square-start; stroke: variables.$color-square-stroke-start;}
+    100% { fill: variables.$color-square-end; stroke: variables.$color-square-stroke-end;}
+}
+
+@keyframes rectangle-animation {
+    0% { fill: variables.$color-rectangle-start; stroke: variables.$color-rectangle-stroke-start;}
+    100% { fill: variables.$color-rectangle-end; stroke: variables.$color-rectangle-stroke-end;}
+}
+
+@keyframes circle-animation {
+    0% { fill: variables.$color-circle-start; stroke: variables.$color-circle-stroke-start;}
+    100% { fill: variables.$color-circle-end; stroke: variables.$color-circle-stroke-end;}
+}
+
+@keyframes ellipse-animation {
+    0% { fill: variables.$color-ellipse-start; stroke: variables.$color-ellipse-stroke-start;}
+    100% { fill: variables.$color-ellipse-end; stroke: variables.$color-ellipse-stroke-end;}
+}
